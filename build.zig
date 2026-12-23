@@ -50,6 +50,7 @@ pub fn build(b: *std.Build) void {
             .link_libc = true,
         }),
     });
+    exe.pie = true;
     exe.root_module.addImport("wayland", wayland);
     c_mods.addTo(exe.root_module);
     linkGraphicsLibraries(exe.root_module);

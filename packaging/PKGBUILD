@@ -1,14 +1,16 @@
-# Maintainer: dragonruler1000 <github@me.minecraftchest2.us>
+# Maintainer: shbernal <shbernal.01@gmail.com>
+# Contributor: dragonruler1000 <github@me.minecraftchest2.us>
+# Issues and fixes: https://github.com/shbernal/aur-packages
 
-pkgname=wlpipes
+pkgname=wlpipes-git
 # Keep in step with .version in build.zig.zon, and tag the release to match.
-pkgver=0.1.3
+pkgver=0.1.4
 pkgrel=1
 pkgdesc="The Windows 95 3D Pipes screensaver, as a native Wayland client"
 arch=('x86_64')
 url="https://github.com/dragonruler1000/wlpipes"
 license=('MIT')
-depends=('wayland' 'libglvnd')
+depends=('glibc' 'wayland' 'libglvnd')
 makedepends=('git' 'zig>=0.17.0' 'wayland-protocols' 'pkgconf')
 optdepends=('hypridle: run the screensaver after an idle timeout'
             'hyprlock: lock the session once the screensaver has been running')
