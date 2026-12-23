@@ -8,7 +8,7 @@ pkgver=0.1.4
 pkgrel=1
 pkgdesc="The Windows 95 3D Pipes screensaver, as a native Wayland client"
 arch=('x86_64')
-url="https://github.com/dragonruler1000/wlpipes"
+url="https://github.com/dragonruler1000/wlpipes-git"
 license=('MIT')
 depends=('glibc' 'wayland' 'libglvnd')
 makedepends=('git' 'zig>=0.17.0' 'wayland-protocols' 'pkgconf')
