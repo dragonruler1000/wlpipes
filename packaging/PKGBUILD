@@ -4,7 +4,7 @@
 
 pkgname=wlpipes
 # Keep in step with .version in build.zig.zon, and tag the release to match.
-pkgver=0.1.4
+pkgver=0.1.5
 pkgrel=1
 pkgdesc="The Windows 95 3D Pipes screensaver, as a native Wayland client"
 arch=('x86_64')
@@ -28,6 +28,7 @@ prepare() {
 	# Zig resolves the zig-wayland dependency over the network. Doing it here
 	# keeps build() offline, which is where makepkg expects the network to be
 	# unavailable.
+	export ZIG_GLOBAL_CACHE_DIR="$srcdir/zig-global-cache"
 	zig build --fetch
 }
 
